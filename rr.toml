@@ -1,0 +1,12 @@
+# config
+logging = true
+use_os_clipboard = true
+stdout = true
+
+[chars]
+length = 14
+lower = true
+upper = true
+number = true
+symbol = true
+
